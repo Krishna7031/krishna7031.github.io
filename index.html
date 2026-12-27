@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sai Krishna, DevOps and DevSecOps engineer</title>
-<meta name="description" content="I help get security software running on servers that will never touch the internet. Pipelines, containers, PostgreSQL and installers that work offline.">
+<title>Sai Krishna, DevOps and DevSecOps engineer in cybersecurity</title>
+<meta name="description" content="DevOps and DevSecOps engineer in cybersecurity. I help get SIEM, SOAR, IAM and PAM products running on servers that will never touch the internet.">
 <link rel="canonical" href="https://krishna7031.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Sai Krishna: From commit to client. No internet required.">
-<meta property="og:description" content="DevOps and DevSecOps engineer. Secure pipelines, containers, PostgreSQL and installers that work offline.">
+<meta property="og:description" content="DevOps and DevSecOps engineer in cybersecurity. Secure pipelines, containers, PostgreSQL and installers that work offline.">
 <meta property="og:url" content="https://krishna7031.github.io/">
 <meta property="og:image" content="https://krishna7031.github.io/preview.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -124,6 +124,14 @@ h1 span{display:block}
 .more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 48px;margin-top:24px}
 .more h4{font:700 1.2rem/1.3 var(--display);margin:0}
 .more p{margin-top:8px}
+.nine{margin-top:44px;gap:40px 48px}
+.nine>div{border-top:2px solid var(--ink);padding-top:18px}
+.nine h3{font-size:1.2rem;font-weight:700;letter-spacing:-.01em;line-height:1.3}
+.prods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 48px;margin:40px 0 0}
+.prods div{border-top:1px solid var(--rule);padding:22px 0 26px}
+.prods dt{font:800 2rem/1.1 var(--display);letter-spacing:-.02em;color:var(--green)}
+.also{border-top:1px solid var(--rule);padding-top:20px;color:var(--soft)}
+.prods dd{margin:8px 0 0;max-width:22em;line-height:1.5}
 .jobs{margin-top:52px}
 .job{display:grid;grid-template-columns:200px minmax(0,1fr)}
 .when{color:var(--soft);text-wrap:balance;padding-right:24px;padding-top:2px}
@@ -175,6 +183,8 @@ h1 span{display:block}
  .gap{height:104px;padding:0 20px;align-items:center;justify-content:flex-end}
  .pkg{left:19px;top:23px;transform:translate(0,40px)}.pkg.start{transform:translate(0,-40px)}
  .say{flex-direction:column;align-items:flex-start;min-height:150px;justify-content:flex-start}
+ .prods{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}
+ .nine{gap:28px}
  .case,.oss,.two,.more{grid-template-columns:minmax(0,1fr)}
  .job{grid-template-columns:minmax(0,1fr)}.when{padding:0 0 6px 32px}.did{margin-left:8px;padding:0 0 44px 24px}.did::before{bottom:-46px}.wip{padding:22px 20px}.wipg{grid-template-columns:minmax(0,1fr)}
  .row,.skills div{grid-template-columns:minmax(0,1fr)}
@@ -193,7 +203,7 @@ h1 span{display:block}
 <section class="hero wrap">
  <h1><span>From commit to client.</span><span>No internet required.</span></h1>
  <div class="intro">
-  <p><strong>Hi, I'm Sai Krishna,</strong> a DevOps and DevSecOps engineer. I help get security software running on servers that will never touch the internet. Everything they need has to be in the box, and I like making sure it is.</p>
+  <p><strong>Hi, I'm Sai Krishna,</strong> a DevOps and DevSecOps engineer in cybersecurity. I help get security products running on servers that will never touch the internet. Everything they need has to be in the box, and I like making sure it is.</p>
   <div class="acts"><a class="btn main" href="https://drive.google.com/file/d/1-eoIlujeO65wgCA16zLTcASA9ApSf7EG/view?usp=sharing" target="_blank" rel="noopener">See my resume</a><a class="btn" href="mailto:krishna70310@gmail.com">Email me</a></div>
  </div>
  <div class="line" role="group" aria-label="How a release reaches a client">
@@ -210,6 +220,20 @@ h1 span{display:block}
    <li><button class="stage"><span class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l5 5 9-10"/></svg></span><span class="lab">Running</span></button></li></ol></div>
  </div>
  <div class="say"><p id="say" aria-live="polite">All green. Pick any step to see what happens there.</p><button class="btn" id="run" hidden>Ship it again</button></div>
+</section>
+
+<section class="wrap sec" id="products">
+ <h2>Some of the products I help ship</h2>
+ <p class="lead">TechBridge builds cybersecurity products, and I look after how 12 of them are built, scanned, packaged and installed. They protect other people's systems, so I try to treat the way they're delivered with the same care.</p>
+ <dl class="prods">
+  <div><dt>SIEM</dt><dd>Collects logs from everywhere and spots threats in them</dd></div>
+  <div><dt>SOAR</dt><dd>Responds to those threats automatically</dd></div>
+  <div><dt>UEBA</dt><dd>Notices when a person or device behaves unusually</dd></div>
+  <div><dt>IAM</dt><dd>Decides who gets in, and to what</dd></div>
+  <div><dt>PAM</dt><dd>Guards the most powerful accounts</dd></div>
+  <div><dt>NAC</dt><dd>Decides which devices may join the network</dd></div>
+ </dl>
+ <p class="also">There are others too, including patch management, vulnerability assessment and chatbots.</p>
 </section>
 
 <section class="wrap sec" id="changed">
@@ -277,6 +301,28 @@ h1 span{display:block}
   <p class="why">If a scanner breaks, the build is marked unstable. I'd rather it said "we don't know" than let missing results look like good news.</p></div>
   <figure class="fig"><table class="rep"><tbody><tr><th scope="row">Secrets, Gitleaks</th><td>Finished</td></tr><tr><th scope="row">Images, Trivy</th><td>Finished</td></tr><tr><th scope="row">Source code, SonarQube</th><td>Finished</td></tr><tr class="bad"><th scope="row">Running app, OWASP ZAP</th><td>No results</td></tr></tbody><tfoot><tr><th scope="row">Build</th><td><span>Unstable</span></td></tr></tfoot></table>
   <figcaption>An example: three scanners finished, one didn't, so the build says so.</figcaption></figure></article>
+ <article class="case"><div>
+  <h3>Looking after the tools that build everything</h3>
+  <p>Jenkins can build and release every product we have, so it deserves the most protection. I put it behind Nginx with trusted HTTPS, and closed every other way in.</p>
+  <p>This one was hard. All 11 build agents had to move to encrypted connections too, and Java is strict about certificates, so they needed an internal name it would trust. SonarQube then moved in behind the same door, without disturbing Jenkins.</p>
+  <p class="why">Setting up a certificate is half the job. I also wrote down how to renew it and how to roll back, for the day I'm not around.</p></div>
+  <figure class="fig"><svg viewBox="0 0 420 356" role="img" aria-label="People and 11 Jenkins agents connect over HTTPS to Nginx. Behind it, on the same machine only, sit Jenkins and SonarQube. The SonarQube database has no open port."><g font-size="16" font-weight="600"><rect x="0" y="0" width="195" height="46" rx="6" fill="#b9cdc2"/><text x="97.5" y="29" text-anchor="middle" fill="#10231b">People</text><rect x="225" y="0" width="195" height="46" rx="6" fill="#b9cdc2"/><text x="322.5" y="29" text-anchor="middle" fill="#10231b">11 build agents</text><path d="M97 50V86m-7-8l7 8 7-8" fill="none" stroke="#0b7d47" stroke-width="3"/><path d="M323 50V86m-7-8l7 8 7-8" fill="none" stroke="#0b7d47" stroke-width="3"/><text x="210" y="75" text-anchor="middle" fill="#0b7d47">HTTPS only</text><rect x="0" y="90" width="420" height="46" rx="6" fill="#0b7d47"/><text x="210" y="119" text-anchor="middle" fill="#fff">Nginx, the one way in</text><rect x="1" y="162" width="418" height="193" rx="8" fill="none" stroke="#8fab9d" stroke-width="2" stroke-dasharray="6 5"/><path d="M97 140V190m-7-8l7 8 7-8" fill="none" stroke="#0b7d47" stroke-width="3"/><path d="M323 140V190m-7-8l7 8 7-8" fill="none" stroke="#0b7d47" stroke-width="3"/><rect x="18" y="194" width="177" height="46" rx="6" fill="#b9cdc2"/><text x="106.5" y="223" text-anchor="middle" fill="#10231b">Jenkins</text><rect x="225" y="194" width="177" height="46" rx="6" fill="#b9cdc2"/><text x="313.5" y="223" text-anchor="middle" fill="#10231b">SonarQube</text><path d="M313 244V270m-7-8l7 8 7-8" fill="none" stroke="#0b7d47" stroke-width="3"/><rect x="225" y="274" width="177" height="46" rx="6" fill="#ffc93c"/><text x="313.5" y="303" text-anchor="middle" fill="#10231b">Its database</text><text x="18" y="296" fill="#10231b">Not reachable</text><text x="18" y="317" fill="#10231b">from the network</text></g></svg><figcaption>One door, and everything else stays inside the machine.</figcaption></figure></article>
+</section>
+
+<section class="wrap sec" id="quiet">
+ <h2>The quieter work</h2>
+ <p class="lead">The things nobody notices when they go right. I'm fond of these.</p>
+ <div class="more nine">
+  <div><h3>Backups that leave the building</h3><p>Jenkins and its certificates are backed up daily, checked, and copied to a second server every 6 hours. An emergency card tells IT exactly what to do.</p></div>
+  <div><h3>Agents that wake themselves up</h3><p>The build agents used to be started by hand every day. Now they start with the machine and come back after a crash.</p></div>
+  <div><h3>A PAM product in containers</h3><p>I packaged its web app, session proxy and security extensions into one image, with the database beside it and a guide for running it.</p></div>
+  <div><h3>One product, one repository</h3><p>I wrote the standard for bringing scattered repositories together, with a five-step migration other departments can follow.</p></div>
+  <div><h3>A Docker guide for beginners</h3><p>I made the case for containerized development to leadership, then wrote a 16-chapter guide to help developers get comfortable with it.</p></div>
+  <div><h3>Fix lists for AI editors</h3><p>Each scan report comes with a prioritized prompt that developers can paste into their AI editor. Secret values are never included.</p></div>
+  <div><h3>Recovery steps for bad days</h3><p>Written procedures for database failover, split-brain, certificate renewal and rebuilding Jenkins, so nobody has to improvise.</p></div>
+  <div><h3>Secrets that can live in Git</h3><p>A design, for now: values are encrypted, the key is kept somewhere else, and there's a path to HashiCorp Vault.</p></div>
+  <div><h3>Checks before the merge</h3><p>A proposal: every pull request passes its checks on a trusted machine first, and a branch can't change its own rules.</p></div>
+ </div>
 </section>
 
 <section class="wrap sec" id="open">
@@ -304,20 +350,21 @@ h1 span{display:block}
  <p class="lead">Mostly the hard way: on-premises, in a startup, through real debugging nights. I'm grateful for all of it, and I'm still learning.</p>
  <div class="jobs">
   <article class="job next"><div class="when">Right now</div><div class="did"><h3>Studying for the CKA</h3><p>I'm preparing for the Certified Kubernetes Administrator exam, with AWS DevOps Engineer Professional next.</p></div></article>
-  <article class="job "><div class="when">July 2026 to present</div><div class="did"><h3>Senior Associate DevOps Engineer</h3><div class="co">TechBridge, Gurugram</div><p class="sum">Making releases safer to ship, and easier to recover when something goes wrong.</p><ul><li>Brought security scanning into the build, with one readable report at the end</li><li>Moved PostgreSQL into Docker, with two tested high-availability designs</li><li>Gave Jenkins a one-command recovery, and taught its 11 agents to restart themselves</li><li>Helped teams move to containerized development, with a 16-chapter guide written for beginners</li></ul>
+  <article class="job "><div class="when">July 2026 to present</div><div class="did"><h3>Senior Associate DevOps Engineer</h3><div class="co">TechBridge, cybersecurity products, Gurugram</div><p class="sum">Making releases safer to ship, and easier to recover when something goes wrong.</p><ul><li>Brought security scanning into the build, with one readable report at the end</li><li>Moved PostgreSQL into Docker, with two tested high-availability designs</li><li>Put Jenkins and SonarQube behind one secure entrance, with trusted HTTPS</li><li>Gave Jenkins a one-command recovery, and taught its 11 agents to restart themselves</li><li>Helped teams move to containerized development, with a 16-chapter guide written for beginners</li></ul>
    <div class="wip"><h4>On my desk at the moment</h4><div class="wipg"><dl>
     <div><dt>Automated deployment testing</dt><dd>I'm setting up Terraform to create three servers of different sizes, so a package can be tried on each while Grafana shows how they cope. The hope is to find problems before a client does.</dd></div>
     <div><dt>One installer for everything</dt><dd>A single offline installer to replace the separate ones.</dd></div>
     <div><dt>OpenSearch</dt><dd>Early days. I'm learning how to run it well before I rely on it.</dd></div></dl>
     <svg viewBox="0 0 400 226" role="img" aria-label="One package is installed on a small, a medium and a large server, and Grafana watches all three."><g font-size="15" font-weight="600"><rect x="0" y="82" width="68" height="68" rx="7" fill="#ffc93c"/><path d="M27 82h14v23l-7-5-7 5z" fill="#10231b"/><text x="34" y="171" text-anchor="middle" fill="#10231b">Package</text><path d="M80 116h34m-9-8l9 8-9 8" fill="none" stroke="#0b7d47" stroke-width="3"/><rect x="130" y="102" width="74" height="48" rx="5" fill="#0b7d47"/><path d="M141 118h38" stroke="#d8f5e4" stroke-width="3" stroke-linecap="round" opacity=".55"/><circle cx="191" cy="118" r="3" fill="#b8f56a"/><path d="M141 136h38" stroke="#d8f5e4" stroke-width="3" stroke-linecap="round" opacity=".55"/><circle cx="191" cy="136" r="3" fill="#b8f56a"/><text x="167" y="171" text-anchor="middle" fill="#10231b">Small</text><rect x="222" y="66" width="80" height="84" rx="5" fill="#0b7d47"/><path d="M233 82h44" stroke="#d8f5e4" stroke-width="3" stroke-linecap="round" opacity=".55"/><circle cx="289" cy="82" r="3" fill="#b8f56a"/><path d="M233 100h44" stroke="#d8f5e4" stroke-width="3" stroke-linecap="round" opacity=".55"/><circle cx="289" cy="100" r="3" fill="#b8f56a"/><path d="M233 118h44" stroke="#d8f5e4" stroke-width="3" stroke-linecap="round" opacity=".55"/><circle cx="289" cy="118" r="3" fill="#b8f56a"/><path d="M233 136h44" stroke="#d8f5e4" stroke-width="3" stroke-linecap="round" opacity=".55"/><circle cx="289" cy="136" r="3" fill="#b8f56a"/><text x="262" y="171" text-anchor="middle" fill="#10231b">Medium</text><rect x="320" y="26" width="80" height="124" rx="5" fill="#0b7d47"/><path d="M331 42h44" stroke="#d8f5e4" stroke-width="3" stroke-linecap="round" opacity=".55"/><circle cx="387" cy="42" r="3" fill="#b8f56a"/><path d="M331 60h44" stroke="#d8f5e4" stroke-width="3" stroke-linecap="round" opacity=".55"/><circle cx="387" cy="60" r="3" fill="#b8f56a"/><path d="M331 78h44" stroke="#d8f5e4" stroke-width="3" stroke-linecap="round" opacity=".55"/><circle cx="387" cy="78" r="3" fill="#b8f56a"/><path d="M331 96h44" stroke="#d8f5e4" stroke-width="3" stroke-linecap="round" opacity=".55"/><circle cx="387" cy="96" r="3" fill="#b8f56a"/><path d="M331 114h44" stroke="#d8f5e4" stroke-width="3" stroke-linecap="round" opacity=".55"/><circle cx="387" cy="114" r="3" fill="#b8f56a"/><path d="M331 132h44" stroke="#d8f5e4" stroke-width="3" stroke-linecap="round" opacity=".55"/><circle cx="387" cy="132" r="3" fill="#b8f56a"/><text x="360" y="171" text-anchor="middle" fill="#10231b">Large</text><rect x="130" y="188" width="269" height="36" rx="5" fill="none" stroke="#8dbca2" stroke-width="2"/><text x="265" y="211" text-anchor="middle" fill="#10231b">Grafana watches all three</text></g></svg></div></div></div></article>
-  <article class="job "><div class="when">February to June 2026</div><div class="did"><h3>Associate DevOps Engineer</h3><div class="co">TechBridge, Gurugram</div><p class="sum">Tidying up how software gets built, so everything after it could be simpler.</p><ul><li>Made product packages about 80% smaller</li><li>Brought 90+ pipelines down to 12 for CI and one shared CD</li><li>Moved each product into one repository, so one change is one pull request</li></ul></div></article>
+  <article class="job "><div class="when">February to June 2026</div><div class="did"><h3>Associate DevOps Engineer</h3><div class="co">TechBridge, cybersecurity products, Gurugram</div><p class="sum">Tidying up how software gets built, so everything after it could be simpler.</p><ul><li>Made product packages about 80% smaller</li><li>Brought 90+ pipelines down to 12 for CI and one shared CD</li><li>Moved each product into one repository, so one change is one pull request</li></ul></div></article>
   <article class="job "><div class="when">November 2025 to January 2026</div><div class="did"><h3>AWS Cloud Engineer Intern</h3><div class="co">HEProAI</div><p class="sum">My introduction to building without servers.</p><ul><li>Built serverless systems with Lambda, API Gateway and DynamoDB, with sign-in through Cognito</li><li>Provisioned them with Terraform, and automated releases with GitHub Actions and Jenkins</li></ul></div></article>
   <article class="job "><div class="when">June to November 2025</div><div class="did"><h3>GCP Cloud Engineer Intern</h3><div class="co">DC Info Tech</div><p class="sum">Where I learned to let code do the setting up.</p><ul><li>Made infrastructure setup 70% faster with Terraform and shell</li><li>Built CI/CD with zero-downtime releases, plus private networks and least-privilege access</li></ul></div></article>
  </div>
  <dl class="skills">
   <div><dt>Containers</dt><dd>Docker, Docker Compose, Kubernetes, Helm</dd></div>
   <div><dt>Delivery</dt><dd>Jenkins, GitHub Actions, Argo CD, Terraform, Git</dd></div>
-  <div><dt>Security</dt><dd>Trivy, SonarQube, OWASP ZAP, Gitleaks, secrets management</dd></div>
+  <div><dt>Security products</dt><dd>SIEM, SOAR, UEBA, IAM, PAM, NAC</dd></div>
+  <div><dt>DevSecOps</dt><dd>Trivy, SonarQube, OWASP ZAP, Gitleaks, secrets management</dd></div>
   <div><dt>Systems</dt><dd>Linux, networking, Nginx, TLS, PostgreSQL, Python, Bash</dd></div>
   <div><dt>Reliability</dt><dd>Prometheus, Grafana, high availability, disaster recovery</dd></div>
   <div><dt>Cloud</dt><dd>AWS and GCP</dd></div>
